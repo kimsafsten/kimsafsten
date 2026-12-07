@@ -1,6 +1,6 @@
 ## Hej, jag heter Kim Säfsten 👋
 
-💼 **Studerar till systemutvecklare .NET på Mediainstitutet**  
+💼 **Studerar till systemutvecklare .NET på Medieinstitutet**  
 🤝 **En del av BSharp**  
 📍 Höör, Skåne  
 🔎 **Söker nya jobb & uppdrag inom systemutveckling**
