@@ -1,10 +1,10 @@
 ## Hej, jag heter Kim Säfsten 👋
 
-🎓 **Studerande Systemutvecklare .NET**  
+💼 **Systemutvecklare .NET på BSharp**  
 📍 Höör, Skåne  
-🔎 **Söker LIA-plats hösten 2026 & våren 2027**
+🔎 **Söker nya jobb & uppdrag inom systemutveckling**
 
-Jag är en strukturerad och lösningsorienterad systemutvecklarstudent med starkt fokus på kvalitet,   
+Jag är en strukturerad och lösningsorienterad systemutvecklare med starkt fokus på kvalitet,  
 samarbete och kontinuerligt lärande. Jag trivs i team, tar ansvar och tycker om att omvandla problem till tydliga och hållbara tekniska lösningar.
 
 ---
@@ -13,20 +13,25 @@ samarbete och kontinuerligt lärande. Jag trivs i team, tar ansvar och tycker om
 
 **Programmering & språk**
 - C#
-- JavaScript
+- TypeScript / JavaScript
 
-**Webb & API**
-- HTML, CSS
-- REST API, JSON
+**Backend**
+- ASP.NET Core Web API
+- Entity Framework Core
+- REST API, JWT-autentisering
 - WebSocket
-- Postman
 
-**Databaser & backend**
+**Frontend**
+- Next.js (React, App Router)
+- HTML, CSS, Tailwind CSS
+
+**Databaser**
 - PostgreSQL
 - MongoDB
-- Entity Framework
 
-**Övrigt**
+**Testning & verktyg**
+- xUnit
+- Postman
 - Git & versionshantering
 - Docker
 - Grundläggande DevOps-tänk
@@ -35,19 +40,17 @@ samarbete och kontinuerligt lärande. Jag trivs i team, tar ansvar och tycker om
 
 ## 🎯 Just nu
 
-- Studerar **Systemutvecklare .NET** på Yrkeshögskolan Medieinstitutet  
-  *(aug 2025 – april 2027)*
-- Bygger projekt inom:
-  - .NET & C#
-  - API-integrationer
-  - Databashantering
+- Arbetar som **Systemutvecklare .NET** på **BSharp**
+- Examensarbete: bygger **AgiPuls**, ett webbaserat tävlingssystem för inofficiella agilitytävlingar
+  - Backend: ASP.NET Core Web API, EF Core, PostgreSQL
+  - Frontend: Next.js, TypeScript, Tailwind
 - Fördjupar mig i strukturerad kod, tydliga API:er och god arkitektur
 
 ---
 
 ## 💼 Tidigare erfarenhet (kort)
 
-Även om jag är ny i utvecklarrollen har jag lång erfarenhet av:
+Utöver utvecklarrollen har jag lång erfarenhet av:
 - ansvar och planering
 - kundkontakt och administration
 - samarbete och arbetsledning
@@ -59,8 +62,8 @@ Detta har gett mig ett professionellt arbetssätt och god förståelse för verk
 ## 📫 Kontakta mig
 
 - 📧 **E-post:** kim@safsten.se  
-- 💼 **LinkedIn:** [linkedin.com/in/kim-safsten](https://linkedin.com/in/kim-safsten)  
+- 💼 **LinkedIn:** [linkedin.com/in/kim-safsten](https://linkedin.com/in/kim-safsten)
 
 ---
 
-✨ *Tack för att du tittar in!*<!--
+✨ *Tack för att du tittar in!*
