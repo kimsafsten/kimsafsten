@@ -23,24 +23,27 @@ samarbete och kontinuerligt lärande. Jag trivs i team, tar ansvar och tycker om
 
 **Frontend**
 - Next.js (React, App Router)
+- Blazor
 - HTML, CSS, Tailwind CSS
 
 **Databaser**
 - PostgreSQL
 - MongoDB
+- Neo4j
 
 **Testning & verktyg**
 - xUnit
+- Cypress
 - Postman
 - Git & versionshantering
 - Docker
+- Jenkins
 - Grundläggande DevOps-tänk
 
 ---
 
 ## 🎯 Just nu
 
-- Arbetar som **Systemutvecklare .NET** på **BSharp**
 - Examensarbete: bygger **AgiPuls**, ett webbaserat tävlingssystem för inofficiella agilitytävlingar
   - Backend: ASP.NET Core Web API, EF Core, PostgreSQL
   - Frontend: Next.js, TypeScript, Tailwind
